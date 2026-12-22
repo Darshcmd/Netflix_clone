@@ -12,6 +12,10 @@ The goal of the bootcamp was to learn and build a frontend project using HTML, C
 - Created multiple movie/show categories
 - Used horizontal scrolling and styled the cards
 
+<img alt="Line drawing of the home page at three window widths, like a building's front elevation: a nav bar, a hero, three rows of cards and a footer. Over 1200 px, cards are 250 by 140. From 769 to 1200 px they are 220 by 125. Up to 768 px they are 180 by 100, the nav links are hidden and the hero drops from 80vh to 60vh. Red marks what responds: the nav bar stays put while the page scrolls, each row scrolls sideways, and a card under the pointer grows to 1.1 times its size and shows its buttons." src="docs/images/page-elevation.png" width="100%">
+
+<sub>The home page at three window widths, drawn to scale from <code>index.html</code> and <code>styles.css</code>. Each row holds six cards.</sub>
+
 **Day 3: Wishlist**
 - Added a feature to save shows to a wishlist
 - Used local storage to keep data even after refreshing
